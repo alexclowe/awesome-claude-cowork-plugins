@@ -1,6 +1,6 @@
 # Real Estate Agent Plugin for Claude
 
-Write listing descriptions, draft client emails, and create market analysis narratives.
+Write listing descriptions, draft client emails, create market analysis narratives, and check what ChatGPT says about you.
 
 Built by [The AI Career Lab](https://theaicareerlab.com/professions/real-estate) — AI tools, guides, and weekly digests designed specifically for real estate agents.
 
@@ -13,6 +13,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/real-estate)
 | `/cma-narrative` | Turn comparable sales data into persuasive market analysis narratives for sellers |
 | `/market-update` | Generate neighborhood or area market update emails for your sphere of influence |
 | `/offer-comparison` | Help sellers navigate multiple offers with side-by-side comparison and analysis |
+| `/chatgpt-visibility-check` | See what ChatGPT says about you: get buyer/seller questions to ask, paste the answers back, get a scorecard and fix list |
 
 ## Skills
 
@@ -20,6 +21,7 @@ This plugin includes skills that activate automatically when you're working on r
 
 - **Real Estate Marketing** — MLS listing writing, social media marketing, factual-accuracy checks (facts-only, verbatim numbers, a verify-before-publish list), Fair Housing Act compliance, property photography direction, and open house marketing
 - **Client Communication** — Real estate client relationship communication for buyers, sellers, and leads including price reductions, contingency explanations, escrow updates, and cold lead re-engagement
+- **ChatGPT Visibility** — Claiming your ChatGPT Business Hub profile, scoring AI answers you paste in, and fixing the sources AI assistants read (Fair Housing-safe questions, no ranking promises)
 
 ## Usage examples
 

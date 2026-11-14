@@ -61,7 +61,7 @@ In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, o
 | Plugin | Commands | Skills | Install |
 |--------|----------|--------|---------|
 | [Property Manager](./property-manager) | `/tenant-notice` `/board-report` `/vendor-email` `/budget-narrative` | Property Management, Board Communication | `/plugin install property-manager@awesome-claude-cowork-plugins` |
-| [Real Estate Agent](./real-estate) | `/listing-description` `/client-email` `/cma-narrative` `/market-update` `/offer-comparison` | Real Estate Marketing, Client Communication | `/plugin install real-estate@awesome-claude-cowork-plugins` |
+| [Real Estate Agent](./real-estate) | `/listing-description` `/client-email` `/cma-narrative` `/market-update` `/offer-comparison` `/chatgpt-visibility-check` | Real Estate Marketing, Client Communication, ChatGPT Visibility | `/plugin install real-estate@awesome-claude-cowork-plugins` |
 
 ### Business & Marketing
 

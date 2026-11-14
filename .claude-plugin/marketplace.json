@@ -522,14 +522,16 @@
     {
       "name": "real-estate",
       "source": "./real-estate",
-      "description": "Write listing descriptions, draft client emails, and create market analysis narratives",
+      "description": "Write listing descriptions, draft client emails, create market analysis narratives, and check what ChatGPT says about you",
       "category": "real-estate",
       "tags": [
         "real-estate",
         "listings",
         "MLS",
         "client-communication",
-        "marketing"
+        "marketing",
+        "chatgpt",
+        "ai-visibility"
       ]
     },
     {
