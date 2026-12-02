@@ -1,7 +1,7 @@
 {
   "name": "real-estate",
   "description": "Write listing descriptions, draft client emails, create market analysis narratives, and check what ChatGPT says about you",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "The AI Career Lab",
     "email": "hello@theaicareerlab.com"

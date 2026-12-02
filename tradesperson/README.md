@@ -10,7 +10,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/tradesperson
 |---------|-------------|
 | `/estimate` | Generate customer estimates with line items for labor, materials, permits, and warranties across plumbing, electrical, HVAC, and general trades |
 | `/inspection-report` | Create structured inspection reports from jobsite notes with findings, recommendations, photo references, and code citations |
-| `/scope-of-work` | Draft detailed SOW proposals with phases, materials, timeline, and payment schedule |
+| `/trade-scope-of-work` | Draft detailed SOW proposals with phases, materials, timeline, and payment schedule |
 | `/customer-email` | Write follow-ups, warranty documentation, maintenance reminders, and estimate explanations |
 
 ## Skills
@@ -39,7 +39,7 @@ protection on bedroom circuits, aluminum wiring on 3 branch circuits. House is
 ```
 
 ```
-/scope-of-work
+/trade-scope-of-work
 SOW for commercial HVAC replacement. Building is 4,000 sq ft office space, replacing
 two 5-ton rooftop units with high-efficiency Carrier units. Include ductwork
 inspection/repair, new programmable thermostats, refrigerant line replacement.

@@ -12,7 +12,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/accountant) 
 |---------|-------------|
 | `/tax-return-summary` | Turn a filed 1040 result into a warm, plain-language client summary letter — without inventing a figure |
 | `/tax-planning-memo` | Draft year-end or quarterly planning ideas, framed for verification rather than as guarantees |
-| `/engagement-letter` | Define scope, fees, responsibilities, and boundaries for an accounting or tax engagement |
+| `/quick-engagement-letter` | Define scope, fees, responsibilities, and boundaries for an accounting or tax engagement |
 | `/irs-notice-response` | Draft a calm, professional cover letter responding to a routine IRS notice (CP2000, CP14, CP504) |
 
 ## Skills
@@ -44,7 +44,7 @@ timing. Frame as ideas to evaluate — don't quote current limits, flag them to 
 ```
 
 ```
-/engagement-letter
+/quick-engagement-letter
 Firm: Northline Tax & Advisory. Client: Priya Nair.
 Engagement: individual tax prep, 2025 (federal + state).
 Included: 1040 prep, one state return, e-file. Excluded: bookkeeping, audit
@@ -76,7 +76,7 @@ In Claude Cowork or Claude Code (plugin installs need a paid Claude plan — Pro
 ## More resources
 
 - **Profession hub** — Free tools, guides, and the AI Career Lab pillar guide for accountants: https://theaicareerlab.com/professions/accountant
-- **Accountant AI Prompts** — 60 agentic skills for tax-prep workflow, advisory, planning, IRS controversy, and client comms, with built-in current-law and practice-boundary guards. The done-for-you version of this workflow, $19 one-time: https://clowealex.gumroad.com/l/accountant-ai-prompts?ref=plugin-accountant
+- **Accountant AI Operating System** — A command center plus five connected jobs for tax letters, IRS responses, and planning memos — drafted into your Gmail, Calendar, and Drive for your approval, with living trackers. Always-on current-law and practice-boundary guards. Every prompt included — 67 skills in all. The done-for-you version of this workflow, $19 one-time: https://clowealex.gumroad.com/l/accountant-ai-prompts?ref=plugin-accountant
 - **AI Readiness Audit** — 2-minute score for your practice: https://theaicareerlab.com/audit?profession=accountant
 - **Weekly AI Digest** — Curated AI updates for accountants: https://theaicareerlab.com/newsletter
 

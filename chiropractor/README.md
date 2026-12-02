@@ -80,7 +80,7 @@ In Claude Cowork or Claude Code (plugin installs need a paid Claude plan — Pro
 
 - **Profession hub** — Free tools, guides, and the AI Career Lab pillar guide for chiropractors: https://theaicareerlab.com/professions/chiropractor
 - **Claude Cowork playbook** — How to set up Claude as your daily co-worker: https://theaicareerlab.com/resources/claude-cowork-chiropractor
-- **Chiropractor AI Prompts — coming soon.** Want the done-for-you setup (prompts, templates, and a ready-to-use Claude Project)? Join the waitlist and we'll email you the moment it ships: https://theaicareerlab.com/waitlist/chiropractor
+- **Chiropractor AI Operating System — waitlist.** Want a done-for-you Chiropractor AI Operating System? Join the waitlist and we'll email you if one ships: https://theaicareerlab.com/waitlist/chiropractor
 - **AI Readiness Audit** — 2-minute score for your practice: https://theaicareerlab.com/audit?profession=chiropractor
 - **Weekly AI Digest** — Curated AI updates for chiropractors: https://theaicareerlab.com/newsletter
 

@@ -10,7 +10,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/teacher) —
 |---------|-------------|
 | `/lesson-plan` | Generate standards-aligned lesson plans with differentiation, assessments, and timing |
 | `/rubric` | Create detailed grading rubrics (analytic, holistic, or single-point) aligned to learning objectives |
-| `/parent-email` | Draft professional parent communications for progress updates, behavior concerns, and conferences |
+| `/quick-parent-email` | Draft professional parent communications for progress updates, behavior concerns, and conferences |
 | `/worksheet` | Generate differentiated practice materials with answer keys for any subject area |
 | `/student-data-audit` | Ensure AI-assisted workflows comply with FERPA / COPPA / GDPR; flag PII risks and consent requirements |
 | `/ai-ethics-brief` | Generate a classroom discussion guide on AI bias, hallucination, and academic integrity, tailored to grade level |
@@ -69,7 +69,7 @@ Compare the submissions and flag what's worth a follow-up conversation.
 ```
 
 ```
-/parent-email
+/quick-parent-email
 Draft a positive behavior recognition email for a 3rd grader who has shown
 significant improvement in classroom participation and collaboration over the
 past month. Include specific examples the parent can celebrate at home.

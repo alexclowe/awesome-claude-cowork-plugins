@@ -26,7 +26,7 @@ Customize based on the entity type provided:
 - [ ] Health insurance premiums paid (Form 1095-A/B/C)
 - [ ] Estimated tax payments made (dates and amounts)
 - [ ] Asset purchases and dispositions
-- [ ] Contractor payments over $600 (for 1099 filing)
+- [ ] Contractor payments over the current 1099 reporting threshold [verify threshold for the tax year] (for 1099 filing)
 
 **LLC (Single-Member):** Same as Sole Proprietor, plus:
 - [ ] Articles of Organization

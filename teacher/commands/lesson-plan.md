@@ -13,6 +13,8 @@ The user will provide lesson details — this may include grade level, subject a
 4. **Include differentiation** for three levels (below grade level, at grade level, above grade level)
 5. **Create an assessment** tied directly to the learning objectives
 
+**Use only the details given.** Grade, class length, standards, materials, and class details come from the teacher. Anything missing becomes a bracketed placeholder like `[class length]` or `[standard code — verify]`. Never invent a standard code, a district requirement, or a student detail.
+
 ## Output format
 
 Structure your response as:
@@ -86,13 +88,22 @@ Adapt the lesson structure based on the instructional approach requested:
 - Ensure assessments directly measure the stated learning objectives
 - Include at least one check for understanding in every instructional segment
 - This output is an **instructional draft for teacher review** — the teacher should adapt it to their classroom context, student needs, and school or district policies before use
-- If specific standards are not provided, note common standards for the grade/subject and recommend the teacher verify alignment
+- If specific standards are not provided, name the likely framework for the grade/subject and use `[standard code — verify]` rather than guessing a code
+
+## Before you send — lesson check
+
+After the lesson plan — separated by a horizontal rule so it never mixes into what students or a substitute sees — append a **compact** checklist. Include only the lines that apply:
+
+- **✓ Built from your details** — one line confirming the grade, timing, standards, and class details trace to what the teacher provided (nothing invented).
+- **Placeholders to fill** — only if you left bracketed placeholders; list them so it's clear they were omitted, not invented.
+- **Verify before sending** — only the checks that apply: standard codes against your state or district list; segment timings add up to the class period; materials available; accommodations match students' IEP or 504 plans.
 
 ## Print-ready page — always finish with this
 
 After the lesson plan above, build a single, self-contained HTML lesson plan the teacher can open in a browser, save as PDF, print for a sub folder, or drop into a planning binder. Do this every time, as the closing step.
 
 - Base the page only on the details provided; use bracketed placeholders for anything missing — never invent a standard code, a district requirement, or a class detail to fill it out.
+- Leave the lesson check out of the page. Keep any bracketed placeholders visible.
 - Build a header with the grade, subject, lesson title, duration, and the standards addressed, then the objectives, materials list, and the lesson sequence with its timings as clearly labeled sections.
 - Make the timed sequence scannable at a glance — a teacher reads this while teaching, and a substitute may read it cold.
 - Follow it with differentiation, assessment, and any extension or homework sections.

@@ -90,7 +90,7 @@ Include standard disclaimer: "This plan summary is based on the information prov
 ## Writing guidelines
 
 - **Plain language first** — explain concepts before using technical terms
-- **Concrete and specific** — "Save an additional $500/month in your Roth IRA" not "Increase retirement savings"
+- **Concrete and specific** — "Save an additional [amount] per month in your Roth IRA" not "Increase retirement savings"
 - **Empowering, not overwhelming** — break big plans into manageable steps
 - **Client-focused** — frame everything in terms of their goals, not industry metrics
 - **Honest** — if assumptions are optimistic or the plan has risks, say so clearly

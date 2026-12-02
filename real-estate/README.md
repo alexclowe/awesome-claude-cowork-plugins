@@ -10,9 +10,9 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/real-estate)
 |---------|-------------|
 | `/listing-description` | Generate MLS, social media, and marketing descriptions from property details |
 | `/client-email` | Draft client communication emails for real estate scenarios |
-| `/cma-narrative` | Turn comparable sales data into persuasive market analysis narratives for sellers |
+| `/quick-cma-narrative` | Turn comparable sales data into persuasive market analysis narratives for sellers |
 | `/market-update` | Generate neighborhood or area market update emails for your sphere of influence |
-| `/offer-comparison` | Help sellers navigate multiple offers with side-by-side comparison and analysis |
+| `/quick-offer-comparison` | Help sellers navigate multiple offers with side-by-side comparison and analysis |
 | `/chatgpt-visibility-check` | See what ChatGPT says about you: get buyer/seller questions to ask, paste the answers back, get a scorecard and fix list |
 
 ## Skills
@@ -41,7 +41,7 @@ high for the updates. Comps suggest $549-565K range. Recommend $565K.
 ```
 
 ```
-/cma-narrative
+/quick-cma-narrative
 Subject: 3BR/2BA ranch, 1800 sqft, updated kitchen, original baths, corner
 lot, Maplewood NJ. Comps: 1) 22 Elm sold $485K, 1750 sqft, full reno,
 45 days ago. 2) 18 Oak sold $462K, 1900 sqft, original condition, 30 days
@@ -56,7 +56,7 @@ Inventory: 2.1 months. Avg DOM: 28 days (down from 35). List-to-sale:
 ```
 
 ```
-/offer-comparison
+/quick-offer-comparison
 Listing: 123 Main St, asking $550K. Offer 1: $560K, conventional 20% down,
 no contingencies, close in 30 days. Offer 2: $575K with escalation to $590K,
 FHA 3.5% down, inspection + appraisal contingency, close in 45 days.
@@ -80,7 +80,7 @@ In Claude Cowork or Claude Code (plugin installs need a paid Claude plan — Pro
 
 - **Profession hub** — Free tools, guides, and the AI Career Lab pillar guide for real estate agents: https://theaicareerlab.com/professions/real-estate
 - **Claude Cowork playbook** — How to set up Claude as your daily co-worker: https://theaicareerlab.com/resources/claude-cowork-real-estate
-- **Real Estate AI Operating System** — A command center plus five connected jobs for listings, CMAs, seller updates, and deals to close — drafted into your Gmail, Calendar, and Drive for your approval, with living trackers. Ambient fair-housing guard flags steering language before it ships. Every prompt included — 80 skills in all. The done-for-you version of this workflow, $19 one-time: https://clowealex.gumroad.com/l/realtor-ai-prompts?ref=plugin-real-estate
+- **Real Estate AI Operating System** — A command center plus eleven connected jobs for listings, listing appointments, seller updates, open houses, buyers, and deals to close — drafted into your Gmail, Calendar, and Drive for your approval, with living trackers. Ambient fair-housing guard flags steering language before it ships. Every prompt included — 80 skills in all. The done-for-you version of this workflow, $19 one-time: https://clowealex.gumroad.com/l/realtor-ai-prompts?ref=plugin-real-estate
 - **AI Readiness Audit** — 2-minute score for your practice: https://theaicareerlab.com/audit?profession=real-estate
 - **Weekly AI Digest** — Curated AI updates for real estate agents: https://theaicareerlab.com/newsletter
 

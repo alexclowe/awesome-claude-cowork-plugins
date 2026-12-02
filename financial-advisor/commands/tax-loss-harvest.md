@@ -26,7 +26,7 @@ Note: only harvest from taxable accounts. Show short-term vs long-term separatel
 
 - **Short-term losses harvested**: $X — offsets short-term gains at ordinary rates ([client's bracket]%) → estimated savings $Y
 - **Long-term losses harvested**: $X — offsets long-term gains at [0/15/20]% + NIIT 3.8% if applicable → estimated savings $Y
-- **Excess loss applied to ordinary income**: up to $3,000 per year ($1,500 MFS) → savings at ordinary rate
+- **Excess loss applied to ordinary income**: up to 3,000 dollars per year (1,500 dollars if married filing separately) → savings at ordinary rate
 - **Carryforward**: any excess losses available indefinitely
 - **State tax considerations**: note state treatment of capital losses ([state] follows federal / has separate rules)
 

@@ -8,8 +8,8 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/construction
 
 | Command | Description |
 |---------|-------------|
-| `/project-estimate` | Generate detailed project cost estimates with line items, labor, materials, contingency, and summary breakdowns |
-| `/change-order` | Draft change order documentation with scope changes, cost impacts, schedule adjustments, and approval routing |
+| `/pm-project-estimate` | Generate detailed project cost estimates with line items, labor, materials, contingency, and summary breakdowns |
+| `/pm-change-order` | Draft change order documentation with scope changes, cost impacts, schedule adjustments, and approval routing |
 | `/progress-report` | Create weekly or monthly progress reports with milestone tracking, budget status, and risk assessments |
 | `/rfi-response` | Compose professional RFI responses with technical clarifications, drawing references, and resolution documentation |
 
@@ -23,7 +23,7 @@ This plugin includes skills that activate automatically when you're working on c
 ## Usage examples
 
 ```
-/project-estimate
+/pm-project-estimate
 Preliminary estimate for a 2,400 sq ft single-family residential addition.
 Wood frame construction, new foundation, 2 bedrooms, 1 bathroom, open
 living/kitchen area. Include site prep, foundation, framing, MEP rough-in,
@@ -31,7 +31,7 @@ insulation, drywall, finishes, and landscaping restoration. Region: Northeast US
 ```
 
 ```
-/change-order
+/pm-change-order
 Change order for the Riverside Office Building project. Owner requested
 upgrading all restroom fixtures from standard to ADA-compliant touchless
 units. Affects floors 2-5 (16 restrooms total). Need revised plumbing

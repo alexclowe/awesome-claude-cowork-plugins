@@ -52,7 +52,7 @@ Structure emails with:
 
 ## Important guidelines
 
-- Always specify insurance requirements for on-site work (typical minimums: $1M general liability, workers' compensation as required by law)
+- Always specify insurance requirements for on-site work (use the owner's required minimums — `[general liability minimum]` if not provided — plus workers' compensation as required by law)
 - Include indemnification and hold harmless expectations for formal bid requests
 - Request W-9 or tax documentation for new vendors
 - This output is a **professional draft for property manager review** — the property manager should verify all specifications, budget figures, and contractual terms before sending

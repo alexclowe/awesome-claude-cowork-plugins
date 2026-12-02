@@ -9,7 +9,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/mortgage-bro
 | Command | Description |
 |---------|-------------|
 | `/rate-comparison` | Generate side-by-side rate comparisons across loan products with APR, monthly payment, and total cost breakdowns |
-| `/pre-approval-letter` | Draft pre-approval letters with borrower qualifications, loan terms, and compliance language |
+| `/quick-pre-approval-letter` | Draft pre-approval letters with borrower qualifications, loan terms, and compliance language |
 | `/client-update` | Create status update communications for borrowers at each stage of the loan process |
 | `/refinance-analysis` | Produce refinance scenario analyses comparing current vs. proposed terms with break-even timelines |
 
@@ -30,7 +30,7 @@ differences and total interest paid over the life of each loan.
 ```
 
 ```
-/pre-approval-letter
+/quick-pre-approval-letter
 Pre-approval letter for John and Sarah Martinez. Approved up to $550,000.
 Combined income $185,000/yr. Credit scores 760/745. 20% down payment from
 savings. Conventional loan, 30-year fixed. Valid for 90 days.

@@ -22,7 +22,7 @@ The user will provide a job posting (full text, URL description, or summary). Yo
 
 **Compensation signals:**
 - No salary range disclosed in jurisdictions that mandate pay transparency (CA, CO, NY, WA, IL, MD, etc.)
-- Range so wide it provides no information ($90K–$220K)
+- Range so wide it provides no information (for example, 90K to 220K)
 - "Competitive" or "DOE" with no anchor
 - Equity or "ownership" framed as a substitute for cash without numbers
 

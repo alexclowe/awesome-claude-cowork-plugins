@@ -54,14 +54,14 @@ In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, o
 | [Bookkeeper](./bookkeeper) | `/financial-summary` `/reconciliation-report` `/tax-prep` `/client-email` | Financial Reporting, Tax Communication | `/plugin install bookkeeper@awesome-claude-cowork-plugins` |
 | [Financial Advisor](./financial-advisor) | `/plan-summary` `/review-letter` `/meeting-notes` `/recommendation-memo` `/tax-loss-harvest` `/screen-esg-portfolio` `/compliance-tracker` `/multi-jurisdiction-tax` | Financial Planning, Advisory Communication, Regulatory Change Monitor | `/plugin install financial-advisor@awesome-claude-cowork-plugins` |
 | [Insurance Agent](./insurance-agent) | `/policy-summary` `/renewal-letter` `/claims-doc` `/client-outreach` | Insurance Analysis, Client Retention | `/plugin install insurance-agent@awesome-claude-cowork-plugins` |
-| [Mortgage Broker](./mortgage-broker) | `/rate-comparison` `/pre-approval-letter` `/client-update` `/refinance-analysis` | Mortgage Lending, Client Communication | `/plugin install mortgage-broker@awesome-claude-cowork-plugins` |
+| [Mortgage Broker](./mortgage-broker) | `/rate-comparison` `/quick-pre-approval-letter` `/client-update` `/refinance-analysis` | Mortgage Lending, Client Communication | `/plugin install mortgage-broker@awesome-claude-cowork-plugins` |
 
 ### Real Estate
 
 | Plugin | Commands | Skills | Install |
 |--------|----------|--------|---------|
 | [Property Manager](./property-manager) | `/tenant-notice` `/board-report` `/vendor-email` `/budget-narrative` | Property Management, Board Communication | `/plugin install property-manager@awesome-claude-cowork-plugins` |
-| [Real Estate Agent](./real-estate) | `/listing-description` `/client-email` `/cma-narrative` `/market-update` `/offer-comparison` `/chatgpt-visibility-check` | Real Estate Marketing, Client Communication, ChatGPT Visibility | `/plugin install real-estate@awesome-claude-cowork-plugins` |
+| [Real Estate Agent](./real-estate) | `/listing-description` `/client-email` `/quick-cma-narrative` `/market-update` `/quick-offer-comparison` `/chatgpt-visibility-check` | Real Estate Marketing, Client Communication, ChatGPT Visibility | `/plugin install real-estate@awesome-claude-cowork-plugins` |
 
 ### Business & Marketing
 
@@ -74,7 +74,7 @@ In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, o
 | [Management Consultant](./management-consultant) | `/proposal` `/executive-summary` `/strategy-memo` `/meeting-followup` | Strategic Analysis, Client Deliverables | `/plugin install management-consultant@awesome-claude-cowork-plugins` |
 | [Recruiter](./recruiter) | `/job-description` `/candidate-outreach` `/interview-scorecard` `/offer-letter` `/ghost-job-detect` `/compensation-band-check` | Talent Acquisition, Employer Branding, Ghost Job Detection | `/plugin install recruiter@awesome-claude-cowork-plugins` |
 | [Sales Representative](./sales-rep) | `/prospect-brief` `/follow-up` `/sales-proposal` `/call-prep` | Sales Strategy, Sales Communication | `/plugin install sales-rep@awesome-claude-cowork-plugins` |
-| [Social Media Manager](./social-media-manager) | `/caption` `/content-calendar` `/performance-report` `/strategy-doc` `/visual-brief` `/video-script` `/cross-post` | Social Content Creation, Social Analytics, Visual Design Brief, Platform-Native Voice | `/plugin install social-media-manager@awesome-claude-cowork-plugins` |
+| [Social Media Manager](./social-media-manager) | `/caption` `/quick-content-calendar` `/performance-report` `/quick-strategy-doc` `/visual-brief` `/video-script` `/cross-post` | Social Content Creation, Social Analytics, Visual Design Brief, Platform-Native Voice | `/plugin install social-media-manager@awesome-claude-cowork-plugins` |
 
 ### Tech & AI
 
@@ -112,7 +112,7 @@ In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, o
 
 | Plugin | Commands | Skills | Install |
 |--------|----------|--------|---------|
-| [Teacher](./teacher) | `/lesson-plan` `/rubric` `/parent-email` `/worksheet` `/student-data-audit` `/ai-ethics-brief` `/exam-integrity-check` | Curriculum Design, Classroom Communication, Classroom AI Ethics | `/plugin install teacher@awesome-claude-cowork-plugins` |
+| [Teacher](./teacher) | `/lesson-plan` `/rubric` `/quick-parent-email` `/worksheet` `/student-data-audit` `/ai-ethics-brief` `/exam-integrity-check` | Curriculum Design, Classroom Communication, Classroom AI Ethics | `/plugin install teacher@awesome-claude-cowork-plugins` |
 
 ### Events & Hospitality
 
@@ -124,8 +124,8 @@ In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, o
 
 | Plugin | Commands | Skills | Install |
 |--------|----------|--------|---------|
-| [Construction Project Manager](./construction-pm) | `/project-estimate` `/change-order` `/progress-report` `/rfi-response` | Construction Management, Stakeholder Communication | `/plugin install construction-pm@awesome-claude-cowork-plugins` |
-| [Tradesperson](./tradesperson) | `/estimate` `/inspection-report` `/scope-of-work` `/customer-email` | Trade Documentation, Customer Relations | `/plugin install tradesperson@awesome-claude-cowork-plugins` |
+| [Construction Project Manager](./construction-pm) | `/pm-project-estimate` `/pm-change-order` `/progress-report` `/rfi-response` | Construction Management, Stakeholder Communication | `/plugin install construction-pm@awesome-claude-cowork-plugins` |
+| [Tradesperson](./tradesperson) | `/estimate` `/inspection-report` `/trade-scope-of-work` `/customer-email` | Trade Documentation, Customer Relations | `/plugin install tradesperson@awesome-claude-cowork-plugins` |
 
 ## How it works
 

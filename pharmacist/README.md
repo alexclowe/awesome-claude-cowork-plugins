@@ -68,7 +68,7 @@ In Claude Cowork or Claude Code (plugin installs need a paid Claude plan — Pro
 
 - **Profession hub** — Free tools, guides, and the AI Career Lab pillar guide for pharmacists: https://theaicareerlab.com/professions/pharmacist
 - **Claude Cowork playbook** — How to set up Claude as your daily co-worker: https://theaicareerlab.com/resources/claude-cowork-pharmacist
-- **Pharmacist AI Prompts — coming soon.** Want the done-for-you setup (prompts, templates, and a ready-to-use Claude Project)? Join the waitlist and we'll email you the moment it ships: https://theaicareerlab.com/waitlist/pharmacist
+- **Pharmacist AI Operating System — in development.** A full Pharmacist AI Operating System is in development. Join the waitlist and we'll email you when it ships: https://theaicareerlab.com/waitlist/pharmacist
 - **AI Readiness Audit** — 2-minute score for your practice: https://theaicareerlab.com/audit?profession=pharmacist
 - **Weekly AI Digest** — Curated AI updates for pharmacists: https://theaicareerlab.com/newsletter
 

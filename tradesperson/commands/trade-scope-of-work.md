@@ -63,7 +63,7 @@ MATERIALS SPECIFICATION:
 | [Material 2] | [Brand/model/spec] | [Qty] | [Color/finish/grade] |
 | [Material 3] | [Brand/model/spec] | [Qty] | [Color/finish/grade] |
 
-Material allowances: [If applicable — e.g., "$2,000 allowance for fixtures,
+Material allowances: [If applicable — e.g., "[allowance amount] allowance for fixtures,
 customer to select from supplier"]
 
 ─────────────────────────────────────

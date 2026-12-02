@@ -9,9 +9,9 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/social-media
 | Command | Description |
 |---------|-------------|
 | `/caption` | Generate platform-optimized social media captions with hashtags and posting recommendations |
-| `/content-calendar` | Build structured weekly or monthly content calendars with platform-specific scheduling |
+| `/quick-content-calendar` | Build structured weekly or monthly content calendars with platform-specific scheduling |
 | `/performance-report` | Turn raw social media metrics into professional client performance reports with insights and recommendations |
-| `/strategy-doc` | Create comprehensive social media strategy documents with audience personas and platform plans |
+| `/quick-strategy-doc` | Create comprehensive social media strategy documents with audience personas and platform plans |
 | `/visual-brief` | Design visual specs and text variations for TikTok, Instagram Reels, and LinkedIn carousel from a single prompt |
 | `/video-script` | Write video scripts with timestamps, B-roll cues, captions, and platform-specific hooks |
 | `/cross-post` | Auto-adapt one post for platform-native voice across LinkedIn, X, TikTok, Instagram, and Threads |
@@ -63,7 +63,7 @@ bright natural lighting. CTA goal: Drive saves and link-in-bio clicks.
 ```
 
 ```
-/content-calendar
+/quick-content-calendar
 Brand: Bloom Studio (boutique yoga studio). Platforms: Instagram and TikTok.
 Period: 1 month (March). Content pillars: yoga tips & tutorials, client
 transformations, behind-the-scenes studio life, wellness education, class

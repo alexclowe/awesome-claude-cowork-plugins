@@ -75,7 +75,7 @@ Add a **Fair Housing Compliance Note** at the end confirming: "This listing has 
 
 - Use the property details provided — do not fabricate features, upgrades, or amenities the user didn't mention
 - If key details are missing (e.g., square footage, location), note what's missing and draft with what's available
-- Adapt tone to the price point — a $200K starter home and a $2M estate require different language
+- Adapt tone to the price point — a modest starter home and a multimillion-dollar estate require different language
 - This output is a **professional draft** — the agent should verify all property details, MLS compliance, and Fair Housing compliance before publishing
 
 ## Print-ready page — always finish with this

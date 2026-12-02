@@ -47,8 +47,8 @@ For each income type, determine which jurisdictions can tax it:
 ### Compliance Obligations
 
 For each jurisdiction:
-- **Federal**: 1040; FBAR (FinCEN 114) if aggregate foreign accounts >$10K; FATCA (Form 8938) for foreign assets above thresholds; Forms 5471/8865 for foreign business interests; Form 3520 for foreign trusts and large gifts
-- **State**: resident vs. nonresident vs. part-year forms; estimated payments; specific surtaxes (e.g., MA 4% surtax on income >$1M)
+- **Federal**: 1040; FBAR (FinCEN 114) if aggregate foreign accounts exceed 10,000 dollars; FATCA (Form 8938) for foreign assets above thresholds; Forms 5471/8865 for foreign business interests; Form 3520 for foreign trusts and large gifts
+- **State**: resident vs. nonresident vs. part-year forms; estimated payments; specific surtaxes (e.g., MA 4% surtax on income above 1 million dollars [verify current threshold])
 - **Foreign**: local return obligations; tax identification numbers; social security totalization agreements
 
 ### Planning Moves
