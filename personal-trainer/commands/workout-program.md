@@ -78,20 +78,37 @@ After the program — separated by a horizontal rule so it never mixes into what
 - This output is a **program draft for trainer review** — the trainer should adjust based on in-person assessment and client feedback
 - All fitness content is for educational purposes only — clients should consult a qualified healthcare provider for medical conditions
 
-## Print-ready page — always finish with this
+## Claude Doc — always finish with this
 
-After the program above, build a single, self-contained HTML training program sheet the client can open in a browser, save as PDF, or pull up on their phone at the gym. Do this every time, as the closing step.
+After the program above, put the finished workout program into a document the user can keep. Do this every time, as the closing step. Your reply comes first: the copy-ready text, then the check below its rule. The check never goes into the document, and the document never replaces the text.
 
-- Base the page only on the details provided; use bracketed placeholders for anything missing — never invent a client detail, a load, or an injury history to fill it out.
-- Build a header with the client's name, goal, split, frequency, and program length, then one clearly labeled card per training day containing that day's exercise table plus its warm-up and cool-down.
-- Follow the day cards with the progression plan and any injury modifications as their own sections.
-- Keep the exercise tables readable on a phone — the client will use this between sets.
-- Put only the client-facing program in the page — leave the program check out of it. Keep any bracketed placeholders visible.
-- Put the educational-use-only note and "check with your healthcare provider" line at the foot.
-- Give it clean, high-contrast gym styling and a **"Print / Save as PDF"** button.
-- Present it as a rendered artifact when the surface supports it (Claude Cowork and the desktop app show it in the side panel). If artifacts aren't available, output the full HTML in one code block the user can save as `training-program.html` and open.
+**What goes in the document** (on either route below):
 
-Produce the program text first, then the page — never replace one with the other. Make it look like something a trainer would hand a paying client.
+- Base it only on the details provided; use bracketed placeholders for anything missing — never invent a client detail, a load, or an injury history to fill it out.
+- A header with the client's name, goal, split, frequency, and program length, then one clearly labeled section per training day containing that day's exercise table plus its warm-up and cool-down.
+- The progression plan and any injury modifications as their own sections after the training days.
+- Exercise tables kept readable on a phone — the client may use this between sets.
+- Only the client-facing program — leave the program check out of it. Keep any bracketed placeholders visible.
+- The educational-use-only note and "check with your healthcare provider" line at the foot.
+
+### When the Claude Docs tools are available in this session
+
+Check which tools this session actually has — never assume a tool name. When it has the Claude Docs tools:
+
+- **Create the workout program as a Claude Doc** named "Workout Program — [client name]" — fill the brackets from the details given, and keep a bracket where a detail is missing. Create it after your reply text, not before. The Doc is the working copy: the user edits it, comments on it, and shares it in Claude. When the Docs tools carry their own guide, follow it for creating and filling the Doc, and open the Doc for the user as soon as it exists.
+- **The first line under the title is "DRAFT — REVIEW BEFORE SENDING".** It is the Doc's only draft notice — don't add a second one.
+- **No byline.** No author mention, no "me" chip, and no as-of date chip under the title, even where the Docs guide suggests one — a mention prints the Claude account holder's name into the document.
+- **This workout program isn't sent to anyone as a file, so it stays as the Doc** — the trainer reviews and adjusts it there. Don't export a copy unless the user asks. If they ask for a Word or PDF copy, export the Doc to Word, take the "DRAFT — REVIEW BEFORE SENDING" paragraph out of that copy with a tool (never by retyping the file — delete the paragraph whose whole text is that line, change nothing else), and make any PDF from the cleaned Word copy. If you can't clean the file, tell the user in your reply to delete the line near the top that starts 'DRAFT —' before they share it.
+- **If the Doc can't be created** (Claude says a plan limit is reached, or the call fails), say so in one line with the reason it gave, then build the print-ready page below instead. Don't try again in this run.
+
+### When there are no Claude Docs tools
+
+Build a single, self-contained HTML version of the workout program the user can open in a browser and save as PDF, with the same content as above.
+
+- Lay out one card per training day. Give it clean, high-contrast gym styling and a **"Print / Save as PDF"** button.
+- Present it as a rendered artifact when available; otherwise output the full HTML in one code block the user can save as `training-program.html` and open.
+
+Produce the copy-ready text first, then the document — never replace one with the other. Make it look like something a trainer would hand a paying client.
 
 ## About this plugin
 

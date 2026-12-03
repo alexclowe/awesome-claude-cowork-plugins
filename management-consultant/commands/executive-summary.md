@@ -90,18 +90,34 @@ After the executive summary — separated by a horizontal rule so it never mixes
 - **Placeholders to fill** — only if you left bracketed placeholders; list them so it's clear they were omitted, not invented.
 - **Verify before sending** — only the checks that apply: each figure against its source analysis; impact estimates labeled as estimates; owners and dates for next steps assigned.
 
-## Print-ready page — always finish with this
+## Claude Doc — always finish with this
 
-After the executive summary above, build a single, self-contained HTML one-pager the user can open in a browser and save as PDF. Do this every time, as the closing step.
+After the executive summary above, put the finished executive summary into a document the user can keep. Do this every time, as the closing step. Your reply comes first: the copy-ready text, then the check below its rule. The check never goes into the document, and the document never replaces the text.
 
-- Base the page only on the details provided; use bracketed placeholders for anything missing — never invent findings or figures to fill it out.
-- Leave the summary check out of the page. Keep any bracketed placeholders visible.
-- Build a crisp one page: a header (engagement, date, prepared-for), Key Findings, Analysis Summary, the prioritized Recommendations table, Expected Impact, and Next Steps.
-- Put only the client-facing summary in the page — leave any internal notes out of it.
+**What goes in the document** (on either route below):
+
+- Base it only on the details provided; use bracketed placeholders for anything missing — never invent findings or figures to fill it out.
+- A crisp one page: a header (engagement, date, prepared-for), Key Findings, Analysis Summary, the prioritized Recommendations table, Expected Impact, and Next Steps.
+- Only the client-facing summary — leave the summary check and any internal notes out of it. Keep any bracketed placeholders visible.
+
+### When the Claude Docs tools are available in this session
+
+Check which tools this session actually has — never assume a tool name. When it has the Claude Docs tools:
+
+- **Create the executive summary as a Claude Doc** named "Executive Summary — [client or engagement]" — fill the brackets from the details given, and keep a bracket where a detail is missing. Create it after your reply text, not before. The Doc is the working copy: the user edits it, comments on it, and shares it in Claude. When the Docs tools carry their own guide, follow it for creating and filling the Doc, and open the Doc for the user as soon as it exists.
+- **The first line under the title is "DRAFT — REVIEW BEFORE SENDING".** It is the Doc's only draft notice — don't add a second one.
+- **No byline.** No author mention, no "me" chip, and no as-of date chip under the title, even where the Docs guide suggests one — a mention prints the Claude account holder's name into the document.
+- **This executive summary isn't sent to anyone as a file, so it stays as the Doc** — the consultant refines it there and can share it in Claude for review. Don't export a copy unless the user asks. If they ask for a Word or PDF copy, export the Doc to Word, take the "DRAFT — REVIEW BEFORE SENDING" paragraph out of that copy with a tool (never by retyping the file — delete the paragraph whose whole text is that line, change nothing else), and make any PDF from the cleaned Word copy. If you can't clean the file, tell the user in your reply to delete the line near the top that starts 'DRAFT —' before they share it.
+- **If the Doc can't be created** (Claude says a plan limit is reached, or the call fails), say so in one line with the reason it gave, then build the print-ready page below instead. Don't try again in this run.
+
+### When there are no Claude Docs tools
+
+Build a single, self-contained HTML version of the executive summary the user can open in a browser and save as PDF, with the same content as above.
+
 - Give it clean, boardroom-ready styling and a **"Print / Save as PDF"** button.
-- Present it as a rendered artifact when the surface supports it (Claude Cowork and the desktop app show it in the side panel). If artifacts aren't available, output the full HTML in one code block the user can save as `executive-summary.html` and open.
+- Present it as a rendered artifact when available; otherwise output the full HTML in one code block the user can save as `executive-summary.html` and open.
 
-Produce the copy-ready text first, then the page — never replace one with the other. Make it look sharp.
+Produce the copy-ready text first, then the document — never replace one with the other. Make it look sharp.
 
 ## About this plugin
 

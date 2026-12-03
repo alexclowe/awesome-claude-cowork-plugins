@@ -86,18 +86,38 @@ After the summary — separated by a horizontal rule so it never mixes into what
 - **Placeholders to fill** — only if you left bracketed placeholders; list them so it's clear they were omitted, not invented.
 - **Verify before sending** — only the checks that apply: figures against the books for the period; any flagged transaction confirmed with the client; tax and filing deadlines for the client's jurisdiction.
 
-## Print-ready page — always finish with this
+## Claude Doc — always finish with this
 
-After the summary above, build a single, self-contained HTML month-end report the user can open in a browser and save as PDF. Do this every time, as the closing step.
+After the summary above, put the finished month-end summary into a document the user can keep. Do this every time, as the closing step. Your reply comes first: the copy-ready text, then the check below its rule. The check never goes into the document, and the document never replaces the text.
 
-- Base the page only on the figures provided; use bracketed placeholders for anything missing — never invent or estimate numbers to fill it out.
-- Leave the summary check out of the page. Keep any bracketed placeholders visible.
-- Build a header with the client and period, then the headline takeaway, the Period Overview, a numbers/trends table, Notable Items, Action Items, and the Key Metrics table.
-- Put only the client-facing summary in the page. Keep the diplomatic flags (e.g. an unrecognized charge to confirm) since those are for the owner.
+**What goes in the document** (on either route below):
+
+- Base it only on the figures provided; use bracketed placeholders for anything missing — never invent or estimate numbers to fill it out.
+- A header with the client and period, then the headline takeaway, the Period Overview, a numbers/trends table, Notable Items, Action Items, and the Key Metrics table.
+- Only the client-facing summary — leave the summary check out of it. Keep the diplomatic flags (e.g. an unrecognized charge to confirm) since those are for the owner. Keep any bracketed placeholders visible.
+
+### When the Claude Docs tools are available in this session
+
+Check which tools this session actually has — never assume a tool name. When it has the Claude Docs tools:
+
+- **Create the month-end summary as a Claude Doc** named "Month-End Summary — [client name], [month and year]" — fill the brackets from the details given, and keep a bracket where a detail is missing. Create it after your reply text, not before. The Doc is the working copy: the user edits it, comments on it, and shares it in Claude. When the Docs tools carry their own guide, follow it for creating and filling the Doc, and open the Doc for the user as soon as it exists.
+- **The first line under the title is "DRAFT — REVIEW BEFORE SENDING".** It is the Doc's only draft notice — don't add a second one.
+- **No byline.** No author mention, no "me" chip, and no as-of date chip under the title, even where the Docs guide suggests one — a mention prints the Claude account holder's name into the copy the client receives.
+- **Then make the copy that goes to the client: a clean Word (.docx) file.** Export the Doc to Word and save it as "Month-End Summary — [client name], [month and year].docx" with the brackets filled the same way. The export hands the file back as encoded text: decode it with a tool rather than retyping it, then check the saved file's size equals the byte count the export reported. Make a PDF only if the user asks, and make it from the cleaned Word copy — never straight from the Doc, because that copy still carries the DRAFT line.
+- **Take the DRAFT line out of the Word copy** with a tool — never by retyping the file. With python-docx, delete each paragraph whose whole text is "DRAFT — REVIEW BEFORE SENDING" (`p._element.getparent().remove(p._element)`) and save; without python-docx, open the .docx as a zip and drop the `<w:p>` in `word/document.xml` whose joined `<w:t>` text is that line. Match the text, never a position, and change nothing else — the diplomatic flags for the owner stay. Then reopen the file and confirm three things: it opens, the DRAFT line is gone, and the title is still there.
+- **If you can't save or clean the file in this session**, say so in your reply — never in the document: "Open the Doc, choose **Export → Word**, delete the line near the top that starts 'DRAFT —', save it, and send that file."
+- **Never send the Doc itself, or a link to it, to the client.** They usually can't open it, and a document that can still change after it goes out is the wrong thing to send or sign.
+- **End your reply with:** "Make your edits in the Doc, then export a fresh Word copy before you send it — and open the file you send to check it has no line starting 'DRAFT —' near the top."
+- **If the Doc can't be created** (Claude says a plan limit is reached, or the call fails), say so in one line with the reason it gave, then build the print-ready page below instead. Don't try again in this run.
+
+### When there are no Claude Docs tools
+
+Build a single, self-contained HTML version of the month-end summary the user can open in a browser and save as PDF, with the same content as above.
+
 - Give it clean firm styling and a **"Print / Save as PDF"** button.
-- Present it as a rendered artifact when the surface supports it (Claude Cowork and the desktop app show it in the side panel). If artifacts aren't available, output the full HTML in one code block the user can save as `month-end-report.html` and open.
+- Present it as a rendered artifact when available; otherwise output the full HTML in one code block the user can save as `month-end-report.html` and open.
 
-Produce the copy-ready text first, then the page — never replace one with the other. Make it look polished.
+Produce the copy-ready text first, then the document — never replace one with the other. Make it look polished.
 
 ## About this plugin
 

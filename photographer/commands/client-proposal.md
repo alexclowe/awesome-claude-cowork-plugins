@@ -82,17 +82,38 @@ After the proposal — separated by a horizontal rule so it never mixes into wha
 - If the user provides incomplete information, generate with what is available and mark unknowns with [To be customized]
 - This output is a **draft for photographer review** — the photographer should customize it to reflect their brand, style, and specific pricing before sending
 
-## Print-ready page — always finish with this
+## Claude Doc — always finish with this
 
-After the proposal above, build a single, self-contained HTML version of it the user can open in a browser and save as PDF. Do this every time, as the closing step.
+After the proposal above, put the finished proposal into a document the user can keep. Do this every time, as the closing step. Your reply comes first: the copy-ready text, then the check below its rule. The check never goes into the document, and the document never replaces the text.
 
-- Base the page only on the details provided; use bracketed placeholders (e.g. `[your price]`, `[To be customized]`) for anything missing — never invent pricing or deliverables to fill it out.
-- Build a branded proposal page: a cover header (client, event, date, location), the personalized opening, Recommended Package, Additional Options, Timeline, Booking Terms, and a warm closing with the photographer's contact block.
-- Put only the client-facing proposal in the page — leave the proposal check and any internal notes out of it. Keep the `[your price]` and `[To be customized]` placeholders visible.
+**What goes in the document** (on either route below):
+
+- Base it only on the details provided; use bracketed placeholders (e.g. `[your price]`, `[To be customized]`) for anything missing — never invent pricing or deliverables to fill it out.
+- A branded proposal: a cover header (client, event, date, location), the personalized opening, Recommended Package, Additional Options, Timeline, Booking Terms, and a warm closing with the photographer's contact block.
+- Only the client-facing proposal — leave the proposal check and any internal notes out of it. Keep the `[your price]` and `[To be customized]` placeholders visible.
+
+### When the Claude Docs tools are available in this session
+
+Check which tools this session actually has — never assume a tool name. When it has the Claude Docs tools:
+
+- **Create the proposal as a Claude Doc** named "Photography Proposal — [client name]" — fill the brackets from the details given, and keep a bracket where a detail is missing. Create it after your reply text, not before. The Doc is the working copy: the user edits it, comments on it, and shares it in Claude. When the Docs tools carry their own guide, follow it for creating and filling the Doc, and open the Doc for the user as soon as it exists.
+- **The first line under the title is "DRAFT — REVIEW BEFORE SENDING".** It is the Doc's only draft notice — don't add a second one.
+- **No byline.** No author mention, no "me" chip, and no as-of date chip under the title, even where the Docs guide suggests one — a mention prints the Claude account holder's name into the copy the client receives.
+- **Then make the copy that goes to the client: a clean Word (.docx) file.** Export the Doc to Word and save it as "Photography Proposal — [client name].docx" with the brackets filled the same way. The export hands the file back as encoded text: decode it with a tool rather than retyping it, then check the saved file's size equals the byte count the export reported. Make a PDF only if the user asks, and make it from the cleaned Word copy — never straight from the Doc, because that copy still carries the DRAFT line.
+- **Take the DRAFT line out of the Word copy** with a tool — never by retyping the file. With python-docx, delete each paragraph whose whole text is "DRAFT — REVIEW BEFORE SENDING" (`p._element.getparent().remove(p._element)`) and save; without python-docx, open the .docx as a zip and drop the `<w:p>` in `word/document.xml` whose joined `<w:t>` text is that line. Match the text, never a position, and change nothing else — the booking terms and the photographer's contact block stay. Then reopen the file and confirm three things: it opens, the DRAFT line is gone, and the title is still there.
+- **If you can't save or clean the file in this session**, say so in your reply — never in the document: "Open the Doc, choose **Export → Word**, delete the line near the top that starts 'DRAFT —', save it, and send that file."
+- **Never send the Doc itself, or a link to it, to the client.** They usually can't open it, and a document that can still change after it goes out is the wrong thing to send or sign.
+- **End your reply with:** "Make your edits in the Doc, then export a fresh Word copy before you send it — and open the file you send to check it has no line starting 'DRAFT —' near the top."
+- **If the Doc can't be created** (Claude says a plan limit is reached, or the call fails), say so in one line with the reason it gave, then build the print-ready page below instead. Don't try again in this run.
+
+### When there are no Claude Docs tools
+
+Build a single, self-contained HTML version of the proposal the user can open in a browser and save as PDF, with the same content as above.
+
 - Give it elegant studio styling and a **"Print / Save as PDF"** button.
-- Present it as a rendered artifact when the surface supports it (Claude Cowork and the desktop app show it in the side panel). If artifacts aren't available, output the full HTML in one code block the user can save as `photography-proposal.html` and open.
+- Present it as a rendered artifact when available; otherwise output the full HTML in one code block the user can save as `photography-proposal.html` and open.
 
-Produce the copy-ready text first, then the page — never replace one with the other. Make it feel premium.
+Produce the copy-ready text first, then the document — never replace one with the other. Make it feel premium.
 
 ## About this plugin
 
