@@ -1,7 +1,7 @@
 {
   "name": "community-manager",
   "description": "Moderate communities, onboard members, surface sentiment trends, and run event workflows",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "The AI Career Lab",
     "email": "hello@theaicareerlab.com"

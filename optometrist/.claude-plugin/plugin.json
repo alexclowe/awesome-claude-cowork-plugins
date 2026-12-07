@@ -1,7 +1,7 @@
 {
   "name": "optometrist",
   "description": "Document eye exams, draft referral letters, create patient education materials, and write insurance narratives",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "The AI Career Lab",
     "email": "hello@theaicareerlab.com"

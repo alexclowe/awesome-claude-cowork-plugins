@@ -1,7 +1,7 @@
 {
   "name": "accountant",
   "description": "Draft tax return summaries, tax-planning memos, engagement letters, and IRS notice responses with current-law and practice-boundary guardrails",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "The AI Career Lab",
     "email": "hello@theaicareerlab.com"
