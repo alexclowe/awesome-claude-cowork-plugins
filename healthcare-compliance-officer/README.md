@@ -1,6 +1,6 @@
 # Healthcare Compliance Officer Plugin for Claude
 
-Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA QSR.
+Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA's QMSR.
 
 Built by [The AI Career Lab](https://theaicareerlab.com/professions/healthcare-compliance-officer) — AI tools, guides, and weekly digests designed specifically for healthcare compliance officers.
 
@@ -8,7 +8,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/healthcare-c
 
 | Command | Description |
 |---------|-------------|
-| `/validate-ai-device` | Assess clinical validation for an AI-enabled medical device against QSR (21 CFR 820) and generate a documentation gap report |
+| `/validate-ai-device` | Assess clinical validation for an AI-enabled medical device against the QMSR (21 CFR 820) and generate a documentation gap report |
 | `/manage-pccp` | Draft or audit a Predetermined Change Control Plan and check whether a proposed modification stays in scope |
 | `/monitor-adverse-events` | Ingest adverse event descriptions, assess causation, decide if FDA MedWatch reporting is required, and draft the report |
 | `/assess-data-quality` | Evaluate training-data diversity for the intended-use population and flag bias / robustness gaps |
@@ -26,8 +26,8 @@ This plugin includes skills that activate automatically when you're working on h
 /validate-ai-device
 AI-enabled CT triage tool flags suspected intracranial hemorrhage and reorders
 the radiologist worklist. Validation: retrospective study on 4,200 scans from
-3 US sites. Sensitivity 94%, specificity 89%. Map to QSR (21 CFR 820), FDA
-GMLP, and Jan 2026 post-market guidance. Identify documentation gaps before
+3 US sites. Sensitivity 94%, specificity 89%. Map to the QMSR (21 CFR 820),
+FDA GMLP, and 21 CFR 803 reporting. Identify documentation gaps before
 510(k) submission.
 ```
 

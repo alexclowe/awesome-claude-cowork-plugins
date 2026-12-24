@@ -9,7 +9,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/product-mana
 | Command | Description |
 |---------|-------------|
 | `/draft-ai-spec` | Generate a product spec for an AI feature with scope, acceptance criteria, eval plan, and risk mitigations |
-| `/evaluate-ai-risk` | Assess a feature against EU AI Act high-risk categories, FINRA agent rules, and FDA classification; flag gates |
+| `/evaluate-ai-risk` | Assess a feature against EU AI Act high-risk categories, FINRA rules, and FDA classification; flag gates |
 | `/plan-rollout` | Design staged rollout: cohort selection, success metrics, kill criteria, comms plan |
 | `/analyze-user-feedback` | Cluster AI-related issues from tickets and Slack; recommend the next sprint's top 3 fixes |
 
@@ -34,7 +34,7 @@ mitigations.
 /evaluate-ai-risk
 Feature: AI agent that can place trades on behalf of retail brokerage users
 within pre-set guardrails. Markets: US + EU. Need EU AI Act classification,
-FINRA Reg BI / agent rules analysis, and a list of gates we must clear before
+FINRA and Reg BI analysis, and a list of gates we must clear before
 launch.
 ```
 

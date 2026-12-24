@@ -11,7 +11,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/ai-complianc
 | `/audit-ai-system` | Map an AI system against EU AI Act Annex III high-risk criteria and generate a compliance risk assessment with citations |
 | `/track-regulatory-change` | Ingest EU/FINRA/FDA/SEC guidance updates, flag impact on deployed systems, and produce a change-impact report |
 | `/generate-documentation` | Draft EU AI Act quality management system docs, risk management framework, and conformity assessment package |
-| `/eval-autonomous-agent` | Generate a test harness for hallucination, bias, scope creep, and reward misalignment per FINRA 2026 guidelines |
+| `/eval-autonomous-agent` | Generate a test harness for hallucination, bias, scope creep, and reward misalignment using the AI agent risks in FINRA's 2026 oversight report |
 
 ## Skills
 
@@ -32,9 +32,10 @@ the December 2, 2027 start date for Annex III systems.
 
 ```
 /track-regulatory-change
-Last quarter we logged the EU Commission's high-risk classification guidance
-(July 2025), the FINRA autonomous-agent supervisory framework (Q1 2026), and
-the SEC Reg AI proposal. Map each to our credit-decisioning model and our
+We have logged the EU Commission's draft guidelines on high-risk classification
+(May 2026), the AI agent section of FINRA's 2026 oversight report (December
+2025), and the SEC's withdrawal of its predictive data analytics proposal
+(June 2025). Map each to our credit-decisioning model and our
 broker-supervision agent. Flag the items that change our control posture.
 ```
 

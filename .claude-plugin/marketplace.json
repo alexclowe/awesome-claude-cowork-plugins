@@ -285,7 +285,7 @@
     {
       "name": "healthcare-compliance-officer",
       "source": "./healthcare-compliance-officer",
-      "description": "Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA QSR",
+      "description": "Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA's QMSR",
       "category": "healthcare",
       "tags": [
         "healthcare",

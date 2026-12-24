@@ -1,6 +1,6 @@
 {
   "name": "healthcare-compliance-officer",
-  "description": "Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA QSR",
+  "description": "Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA's QMSR",
   "version": "1.1.0",
   "author": {
     "name": "The AI Career Lab",
