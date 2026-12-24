@@ -6,7 +6,7 @@ Research shows profession-specific skills boost AI accuracy by up to 52 percenta
 
 ## Install
 
-In Claude Cowork or Claude Code (plugins need a paid Claude plan — Pro, Max, or Team), add the marketplace once, then install any plugin by name:
+In Claude (every plan, including Free) or Claude Code, add the marketplace once, then install any plugin by name:
 
 ```bash
 # 1. Add the marketplace (one time)
