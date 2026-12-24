@@ -27,7 +27,7 @@ This plugin includes skills that activate automatically when you're working on A
 We deployed a resume-screening model for our 4,000-person org. Trained on 5
 years of internal hiring data, used to rank applicants before recruiter review.
 Operates in EU and US. Assess Annex III exposure and required controls before
-the August 2, 2026 enforcement deadline.
+the December 2, 2027 start date for Annex III systems.
 ```
 
 ```

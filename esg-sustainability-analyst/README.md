@@ -10,7 +10,7 @@ Built by [The AI Career Lab](https://theaicareerlab.com/professions/esg-sustaina
 |---------|-------------|
 | `/extract-esg-data` | Ingest a corporate report and extract ESG KPIs (carbon, diversity, governance) mapped to GRI/SASB/TCFD/CSRD |
 | `/assess-esg-risk` | Map a company against ESG risk frameworks, flag material issues per SASB materiality map, and generate a risk score |
-| `/draft-esg-disclosure` | Generate SEC Rule 10b5-1 disclosures, ESG proxy filings, and sustainability report drafts in CSRD format |
+| `/draft-esg-disclosure` | Generate climate-risk sections for SEC filings, ESG proxy filings, and sustainability report drafts in CSRD format |
 | `/track-esg-performance` | Ingest historical data, benchmark against a peer set, and track progress toward stated targets |
 
 ## Skills
