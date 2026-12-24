@@ -63,7 +63,7 @@ This output is a professional draft — verify all financial data and consult wi
 
 ## Install
 
-In Claude Cowork or Claude Code (plugin installs need a paid Claude plan — Pro, Max, or Team):
+In Claude Cowork or Claude Code (plugins work on every Claude plan; Cowork and Claude Code need a paid one):
 
 ```
 /plugin marketplace add alexclowe/awesome-claude-cowork-plugins
